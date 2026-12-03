@@ -1,2 +1,29 @@
-<?xml version="1.0" encoding="utf-8"?>
-<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle"><channel><title>Flowstate for Mac</title><link>https://goflows.app</link><description>Signed Flowstate updates</description><language>en</language></channel></rss>
+<?xml version="1.0" standalone="yes"?>
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+    <channel>
+        <title>Flowstate</title>
+        <item>
+            <title>0.1.0</title>
+            <pubDate>Thu, 03 Dec 2026 12:24:18 -0500</pubDate>
+            <link>https://goflows.app</link>
+            <sparkle:version>10</sparkle:version>
+            <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[# Flowstate for Mac 0.1.0 (10)
+
+- Purple/navy navigation, lime actions and a clean light workspace.
+- Work, Map, Files and Notes together at the top of the project sidebar.
+- Personal Home dashboard with four overview metrics, project cards, tasks needing attention and recent updates.
+- Choose projects from any of your workspaces to display on Home; selections are saved per account on this Mac.
+- Dashboard refreshes when the current workspace reports project changes.
+- Global Chats opens the conversation list rather than merging different chats.
+- Direct messages show participant names, and the four project tool tiles stay consistently styled.
+- Flowstate → Check for Updates… and a quiet update check at launch.
+- Signed update archives are verified before extraction; installation/relaunch requires confirmation.
+
+Earlier Mac builds require one replacement installation to obtain the updater. Full hardware audio/video testing is not claimed in this release.
+]]></description>
+            <enclosure url="https://github.com/VlctyMike/flowstate-releases/releases/download/mac-v0.1.0-10/Flowstate-0.1.0-10-Mac.zip" length="59063999" type="application/octet-stream" sparkle:edSignature="0eqUoNpxT8FogzqzwoAazVRVX3P3csqOq5p5Pv9ok/kiH6ZE8qY+gQMxmo8sHUbmWHI60Mftbd7JXx3auPZ3Ag=="/>
+        </item>
+    </channel>
+</rss>
