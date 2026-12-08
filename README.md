@@ -1,6 +1,6 @@
 # Flowstate for Mac
 
-[Download Flowstate 0.1.0 (10)](https://github.com/VlctyMike/flowstate-releases/releases/download/mac-v0.1.0-10/Flowstate-0.1.0-10-Mac.zip)
+[Download Flowstate 0.1.0 (12)](https://github.com/VlctyMike/flowstate-releases/releases/download/mac-v0.1.0-12/Flowstate-0.1.0-12-Mac.zip)
 
 Native Mac app for macOS 14 or later, with Apple silicon and Intel support. Signed with Developer ID and notarized by Apple.
 
