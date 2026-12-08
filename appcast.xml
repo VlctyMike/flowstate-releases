@@ -4,26 +4,21 @@
         <title>Flowstate</title>
         <item>
             <title>0.1.0</title>
-            <pubDate>Thu, 03 Dec 2026 12:24:18 -0500</pubDate>
+            <pubDate>Tue, 08 Dec 2026 09:09:25 -0800</pubDate>
             <link>https://goflows.app</link>
-            <sparkle:version>10</sparkle:version>
+            <sparkle:version>12</sparkle:version>
             <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="markdown"><![CDATA[# Flowstate for Mac 0.1.0 (10)
+            <description sparkle:format="markdown"><![CDATA[# Flowstate for Mac 0.1.0 (12)
 
-- Purple/navy navigation, lime actions and a clean light workspace.
-- Work, Map, Files and Notes together at the top of the project sidebar.
-- Personal Home dashboard with four overview metrics, project cards, tasks needing attention and recent updates.
-- Choose projects from any of your workspaces to display on Home; selections are saved per account on this Mac.
-- Dashboard refreshes when the current workspace reports project changes.
-- Global Chats opens the conversation list rather than merging different chats.
-- Direct messages show participant names, and the four project tool tiles stay consistently styled.
-- Flowstate → Check for Updates… and a quiet update check at launch.
-- Signed update archives are verified before extraction; installation/relaunch requires confirmation.
-
-Earlier Mac builds require one replacement installation to obtain the updater. Full hardware audio/video testing is not claimed in this release.
+- New navy and white sidebar with the active sprint and open bug count, and a button to collapse it.
+- Shorter Home with project cards, Customize and Recently updated.
+- Projects open on the board with New task. Other views and tools are under All tools until you pin them.
+- Add task is at the top of each column, and clicking empty column space starts a task.
+- Add tasks directly from the Click for More pop-up.
+- The window is filled edge to edge.
 ]]></description>
-            <enclosure url="https://github.com/VlctyMike/flowstate-releases/releases/download/mac-v0.1.0-10/Flowstate-0.1.0-10-Mac.zip" length="59063999" type="application/octet-stream" sparkle:edSignature="0eqUoNpxT8FogzqzwoAazVRVX3P3csqOq5p5Pv9ok/kiH6ZE8qY+gQMxmo8sHUbmWHI60Mftbd7JXx3auPZ3Ag=="/>
+            <enclosure url="https://github.com/VlctyMike/flowstate-releases/releases/download/mac-v0.1.0-12/Flowstate-0.1.0-12-Mac.zip" length="59520321" type="application/octet-stream" sparkle:edSignature="bzxYCqjqNHBBrCBr2zpirV31sxMA8qKQF+XRd0JeVEzEx/6mVXCLAIicFPS+Kk1DTmpXP4BLHvpheJzsj720Aw=="/>
         </item>
     </channel>
 </rss>
